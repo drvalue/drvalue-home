@@ -56,6 +56,8 @@ export const HOME_ADD_CSS = `
   font-size: 19.5px; line-height: 1.62; color: rgba(255,255,255,.82);
   max-width: 620px; margin: 0 0 34px; word-break: keep-all;
 }
+/* 끝 낱말만 다음 줄로 떨어지지 않게 줄 길이를 고른다. text-wrap 으로 쓰면 nowrap 이 풀린다. */
+.dv_hero p, .dvbiz_card p, .dvcta p { word-break: keep-all; text-wrap-style: balance; }
 .dv_hero_btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
 .dv_hero_btns > * {
   appearance: none; font-family: inherit; cursor: pointer; text-decoration: none;
@@ -68,14 +70,6 @@ export const HOME_ADD_CSS = `
 .dv_hero_prim:hover { background: #b9141a; transform: translateY(-2px); }
 .dv_hero_sec { background: rgba(255,255,255,.08); color: #fff; border-color: rgba(255,255,255,.34); }
 .dv_hero_sec:hover { background: rgba(255,255,255,.16); transform: translateY(-2px); }
-/* CosmoGMP.AI 데모하기 — 문의하기와 같은 급으로 보이지 않게 밝은 그라데이션 알약으로 띄운다(빨강은 M.AX 첫 단추). */
-.dv_hero_btns .dv_hero_ai {
-  background: linear-gradient(100deg, #b7eac9 0%, #9fd8ff 55%, #cdbcff 100%); color: #0b0f14; font-weight: 800;
-  box-shadow: 0 0 0 1px rgba(255,255,255,.28), 0 10px 30px rgba(143,211,255,.32);
-  transition: transform .2s ease, box-shadow .2s ease;
-}
-.dv_hero_btns .dv_hero_ai:hover { transform: translateY(-2px); box-shadow: 0 0 0 1px rgba(255,255,255,.5), 0 14px 36px rgba(143,211,255,.45); }
-.dv_hero_ai svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
 .dv_hero_btns i { font-style: normal; transition: transform .2s ease; }
 .dv_hero_btns > *:hover i { transform: translateX(3px); }
 /* 숫자는 아래 「검증된 구축 역량」 칸에서 세는 것과 같은 것이다. */
@@ -171,7 +165,6 @@ export const HOME_ADD_CSS = `
   .dv_hero_bg { transform: none; }
   .dv_hero_btns > * { transition: none; }
   .dv_hero_btns > *:hover { transform: none; }
-  .dv_hero_btns .dv_hero_ai:hover { transform: none; }
   .dv_hero_set.is-moved .dv_hero_slide[data-active] { animation: none; }
   .dv_hero_set.is-ready .dv_hero_slide:not([data-active]) { transition: none; }
 }
