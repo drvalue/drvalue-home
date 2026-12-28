@@ -56,6 +56,8 @@ export const HOME_ADD_CSS = `
   font-size: 19.5px; line-height: 1.62; color: rgba(255,255,255,.82);
   max-width: 620px; margin: 0 0 34px; word-break: keep-all;
 }
+/* 끝 낱말만 다음 줄로 떨어지지 않게 줄 길이를 고른다. text-wrap 으로 쓰면 nowrap 이 풀린다. */
+.dv_hero p, .dvbiz_card p, .dvcta p { word-break: keep-all; text-wrap-style: balance; }
 .dv_hero_btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
 .dv_hero_btns > * {
   appearance: none; font-family: inherit; cursor: pointer; text-decoration: none;

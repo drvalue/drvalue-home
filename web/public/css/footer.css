@@ -23,6 +23,7 @@
 /* 풋터 하단: 기업 정보 */
 .footer_bottom address { font-style: normal; line-height: 1.8; margin-bottom: 25px; }
 .addr_line { display: flex; flex-wrap: wrap; gap: 0 15px; font-size: 14px; color: #62707e; }
+.addr_line span { word-break: keep-all; text-wrap-style: balance; }
 .addr_line .comp_name { color: #4e5968; font-weight: 700; }
 .addr_line .email a,
 .addr_line .tel a { color: #62707e; text-decoration: underline; display: inline-block; padding: 12px 0; margin: -12px 0; }
